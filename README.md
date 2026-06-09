@@ -1,2 +1,12 @@
-# phishing-awareness-simulator
-a simple phishing awareness simulator project for cyber security internship
+# Phishing Awareness Simulator
+
+A simple cybersecurity awareness project that teaches users how to identify phishing emails.
+
+Technologies Used:
+- HTML
+- JavaScript
+
+Features:
+- Simulated phishing scenario
+- User awareness training
+- Instant feedback
